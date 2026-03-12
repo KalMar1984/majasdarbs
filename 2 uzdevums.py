@@ -87,4 +87,4 @@ plus_button.grid(row=1, column=2, padx=5)
 
 # mainloop() palaiž programmas galveno ciklu
 # tas uztur logu atvērtu un gaida lietotāja darbības (piemēram pogu nospiešanu)
-root.mainloop() 
+root.mainloop()  

@@ -282,4 +282,4 @@ refresh_listbox()
 
 # mainloop() uztur logu aktīvu
 # programma strādā līdz logs tiek aizvērts
-root.mainloop() 
+root.mainloop()  

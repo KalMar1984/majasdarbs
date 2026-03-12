@@ -188,4 +188,4 @@ result_label.pack()
 
 # Šī rinda palaiž GUI programmu
 # un gaida lietotāja darbības
-root.mainloop() 
+root.mainloop()  

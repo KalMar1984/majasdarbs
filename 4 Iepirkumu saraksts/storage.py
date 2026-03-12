@@ -50,4 +50,4 @@ def save_list(items):
             file,       # fails
             indent=4,   # skaists formatējums
             ensure_ascii=False
-        )  
+        )   

@@ -56,4 +56,4 @@ def count_units(items):
         units += item["qty"]
 
     # Atgriež rezultātu
-    return units 
+    return units  
